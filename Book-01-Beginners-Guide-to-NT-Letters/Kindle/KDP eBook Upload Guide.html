@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KDP eBook Upload Guide: Letters of Truth, Book 1</title>
+<style>
+:root { color-scheme: light dark; --line: light-dark(#d5d9e0, #3b414b); --soft: light-dark(#f4f6f9, #20242b); --link: light-dark(#1d5fa8, #8dbdf2); }
+body { font: 16px/1.55 system-ui, sans-serif; max-width: 54rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; background: light-dark(#fff, #16191e); color: light-dark(#1d232b, #e4e7eb); }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 .5rem; }
+h2 { font-size: 1.25rem; margin: 2.5rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1rem; margin: 1.5rem 0 .4rem; }
+a { color: var(--link); }
+table { border-collapse: collapse; width: 100%; }
+.scroll { overflow-x: auto; }
+th, td { text-align: left; vertical-align: top; padding: .55rem .7rem; border-bottom: 1px solid var(--line); }
+thead th { font-size: .9rem; }
+tbody th { width: 11rem; font-weight: 600; }
+.copy { display: flex; gap: .75rem; align-items: flex-start; justify-content: space-between; }
+button { font: inherit; font-size: .85rem; padding: .2rem .65rem; border: 1px solid var(--line); border-radius: 6px; background: var(--soft); color: inherit; cursor: pointer; flex: none; }
+.box { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1.1rem; margin: 1rem 0; }
+.box p { margin: .4rem 0; }
+ul.check { list-style: none; padding: 0; }
+ul.check li { margin: .5rem 0; }
+ul.check label { display: flex; gap: .6rem; }
+ul.check input { margin-top: .35rem; flex: none; }
+code { background: var(--soft); padding: .1rem .3rem; border-radius: 4px; overflow-wrap: anywhere; }
+@media print { button { display: none; } }
+</style>
+</head>
+<body>
+<h1>KDP eBook Upload Guide</h1>
+<p><em>Letters of Truth: A Beginner’s Guide to the New Testament Letters</em> (Book 1, Kindle edition)<br>
+KDP rules checked against Amazon’s help pages in December 2026. Each step links to its source.</p>
+
+<h2>Before you start</h2>
+<ul class="check">
+<li><label><input type="checkbox"><span><strong>Cover image.</strong> There isn’t one in the book folder yet, and the book can’t be published without it. See “Cover” below for the size.</span></label></li>
+<li><label><input type="checkbox"><span><strong>Scripture notice.</strong> Compare the copyright page with Lexham’s license wording. See “Scripture permission” below.</span></label></li>
+<li><label><input type="checkbox"><span><strong>Price and KDP Select.</strong> Both are your call. The facts are in step 3.</span></label></li>
+</ul>
+
+<h3>Files</h3>
+<div class="scroll"><table>
+<tbody>
+<tr><th>Upload this</th><td><code>Letters of Truth — Book 1 (Kindle).epub</code></td></tr>
+<tr><th>Don’t upload</th><td>The Proofread .docx. It has page numbers in its contents and is the base for the paperback.</td></tr>
+<tr><th>If the text changes</th><td>Edit the Proofread .docx, then rebuild the EPUB with <code>build_kindle_epub.py</code>. The command is at the top of that file.</td></tr>
+</tbody></table></div>
+
+<h2>Step 1: Kindle eBook Details</h2>
+<p>On your <a href="https://kdp.amazon.com/en_US/bookshelf">KDP Bookshelf</a>, choose <strong>Create</strong>, then <strong>Kindle eBook</strong>. The title, subtitle, author and series must match the book and the cover (<a href="https://kdp.amazon.com/en_US/help/topic/G201097560">metadata rules</a>).</p>
+<div class="scroll"><table>
+<tbody>
+<tr><th>Language</th><td>English</td></tr>
+<tr><th>Book title</th><td><div class="copy"><span>Letters of Truth</span></div></td></tr>
+<tr><th>Subtitle</th><td><div class="copy"><span>A Beginner’s Guide to the New Testament Letters</span></div></td></tr>
+<tr><th>Series</th><td>Choose <strong>Add series details</strong>: series name “Letters of Truth”, this book is number 1.</td></tr>
+<tr><th>Edition number</th><td>Leave blank.</td></tr>
+<tr><th>Author</th><td>First name: Joaquin. Last name: Cameselle.</td></tr>
+<tr><th>Publishing rights</th><td>“I own the copyright and I hold necessary publishing rights.”</td></tr>
+<tr><th>Sexually explicit</th><td>No</td></tr>
+<tr><th>Reading age</th><td>Leave blank. The book is for a general adult audience.</td></tr>
+</tbody></table></div>
+
+<h3>Description (draft, yours to edit)</h3>
+<div class="box"><div class="copy"><div id="desc">
+<p><b>The New Testament letters are real mail, written to real people under real pressure. Start with who, when and why, and the message comes into focus.</b></p>
+<p>Twenty-one letters sit in the back of your New Testament, from Romans through Jude. Most of their first readers were new believers facing hostile cities, divided churches, false teachers and an old life that kept pulling them back. This guide introduces each letter in a few clear pages, so you know what you are reading before you begin.</p>
+<p>Every chapter follows the same simple pattern:</p>
+<ul>
+<li><b>Who, when and where:</b> the writer, the date and the place</li>
+<li><b>To whom and why:</b> the readers and the pressure they were under</li>
+<li><b>The one-sentence message:</b> the whole letter in a single line</li>
+<li><b>Key verses:</b> two passages from the Lexham English Bible, quoted with their context</li>
+<li><b>For you today:</b> what the letter means for a believer now</li>
+</ul>
+<p>The chapters run in the order the letters were written, so you can follow the first generation of the church from James to the elderly John. A linked guide at the back, Which Letter for Your Struggle?, points you to the right letter on a hard day.</p>
+<p>Written in plain English for new believers, small groups and anyone returning to the Bible. No background is needed.</p>
+</div><button type="button" data-html="desc">Copy HTML</button></div></div>
+<p>KDP accepts simple HTML in the description. Don’t add web addresses, reviews, prices or quotes from readers.</p>
+
+<h3>Keywords</h3>
+<p>Up to seven. These avoid words already in the title, as <a href="https://kdp.amazon.com/en_US/help/topic/G201298500">KDP advises</a>.</p>
+<ol>
+<li><div class="copy"><span>bible study for new believers</span></div></li>
+<li><div class="copy"><span>pauline epistles overview</span></div></li>
+<li><div class="copy"><span>new christian discipleship</span></div></li>
+<li><div class="copy"><span>chronological bible reading</span></div></li>
+<li><div class="copy"><span>epistles background and context</span></div></li>
+<li><div class="copy"><span>small group bible study adults</span></div></li>
+<li><div class="copy"><span>easy to understand scripture reference</span></div></li>
+</ol>
+
+<h3>Categories</h3>
+<p>Choose up to <a href="https://kdp.amazon.com/en_US/help/topic/G200652170">three</a>. KDP’s list changes and I couldn’t see it without your account, so look for the closest match to each of these:</p>
+<ol>
+<li>Bible Study &amp; Reference, New Testament study</li>
+<li>Bible Study &amp; Reference, guides or handbooks</li>
+<li>Christian Living, discipleship or spiritual growth</li>
+</ol>
+
+<h3>Release option</h3>
+<p>Release now, or set up a pre-order. A pre-order can be up to 18 months ahead, and the final file is due at least 72 hours before release. Missing that deadline cancels the pre-order (<a href="https://kdp.amazon.com/en_US/help/topic/G201499380">pre-order rules</a>). The copyright page says 2027, so a 2027 release matches it.</p>
+
+<h2>Step 2: Kindle eBook Content</h2>
+<div class="scroll"><table>
+<tbody>
+<tr><th>DRM</th><td>Your choice, and you can <a href="https://kdp.amazon.com/en_US/help/topic/GDDXGH9VR22ACM8U">change it later</a>. Without DRM, buyers can download the book as EPUB or PDF.</td></tr>
+<tr><th>Manuscript</th><td>Upload the .epub file. Conversion takes about five to seven minutes.</td></tr>
+<tr><th>Cover</th><td>Choose “Upload a cover you already have”, or use Cover Creator.</td></tr>
+<tr><th>AI content</th><td>Answer for the whole book, including the cover. KDP requires you to disclose text, images or translations that an AI tool <em>created</em>, even if you edited them afterward. Using AI to edit, proofread or format text you wrote counts as AI-assisted and doesn’t need disclosure (<a href="https://kdp.amazon.com/en_US/help/topic/G200672390">content guidelines</a>).</td></tr>
+<tr><th>Preview</th><td>Choose <strong>Launch Previewer</strong> and go through the checklist below.</td></tr>
+<tr><th>ISBN</th><td>Leave blank unless you bought one for this ebook. Don’t reuse the paperback’s ISBN: each format needs its own.</td></tr>
+<tr><th>Publisher</th><td>Virtual Tree Academy</td></tr>
+</tbody></table></div>
+
+<h3>Cover</h3>
+<ul>
+<li>1,600 px wide by 2,560 px tall, JPEG, RGB, 300 PPI, under 50 MB</li>
+<li>Front cover only: no spine, back cover or barcode</li>
+<li>Shows “Letters of Truth”, the subtitle, and Joaquin Cameselle</li>
+<li>Add a thin gray border if the background is white or very light</li>
+</ul>
+<p>Source: <a href="https://kdp.amazon.com/en_US/help/topic/G6GTK3T3NUHKLEFX">KDP cover guidelines</a>. The cover is uploaded separately, so it isn’t inside the EPUB.</p>
+
+<h3>Preview checklist</h3>
+<p>Check each one in the phone, tablet and Kindle e-reader views.</p>
+<ul class="check">
+<li><label><input type="checkbox"><span>The title page shows the title once, then the subtitle, author and publisher.</span></label></li>
+<li><label><input type="checkbox"><span>Every line in the Table of Contents opens the right chapter, and there are no page numbers.</span></label></li>
+<li><label><input type="checkbox"><span>The Kindle menu shows the same contents, with the letters listed under each Part.</span></label></li>
+<li><label><input type="checkbox"><span>In the timeline, letter names are larger than the details, and the details are indented.</span></label></li>
+<li><label><input type="checkbox"><span>Key Verses are indented on both sides.</span></label></li>
+<li><label><input type="checkbox"><span>In “Which Letter for Your Struggle?”, the letter names open their chapters.</span></label></li>
+<li><label><input type="checkbox"><span>The faithbridge.app link on the last page opens your site.</span></label></li>
+<li><label><input type="checkbox"><span>The text still reads well at the largest font size and in dark mode.</span></label></li>
+</ul>
+
+<h2>Step 3: Kindle eBook Pricing</h2>
+<div class="scroll"><table>
+<thead><tr><th>Royalty</th><th>Amazon.com list price</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><th>70%</th><td>$2.99 to $12.99</td><td>Amazon subtracts a delivery cost based on file size. This file is very small, because it has no images.</td></tr>
+<tr><th>35%</th><td>$0.99 to $200.00</td><td>For a price outside the 70% range. The $0.99 minimum applies to files under 3 MB.</td></tr>
+</tbody></table></div>
+<p>Source: <a href="https://kdp.amazon.com/en_US/help/topic/G200634560">KDP list price requirements</a>.</p>
+<div class="scroll"><table>
+<tbody>
+<tr><th>KDP Select</th><td>Optional. It puts the book in Kindle’s subscription program, but the ebook can’t be sold or given away anywhere else, including your own site, for 90 days. It renews automatically unless you turn that off (<a href="https://kdp.amazon.com/en_US/help/topic/GD9PMU58BV24QFZ7">enrollment terms</a>). If you plan to offer the ebook on faithbridge.app, don’t enroll.</td></tr>
+<tr><th>Territories</th><td>All territories (worldwide rights), if you hold them.</td></tr>
+<tr><th>Primary marketplace</th><td>Amazon.com</td></tr>
+</tbody></table></div>
+<p>Then choose <strong>Publish Your Kindle eBook</strong>. Amazon reviews the book before it goes on sale.</p>
+
+<h2>Scripture permission</h2>
+<p>The book quotes roughly 145 verses in its Key Verses sections, about 17% of its words. <a href="https://lexhampress.com/LEB-License">Lexham’s license</a> allows selling a work when the LEB is less than 25% of it, so the book is within that limit. For 100 verses or more, Lexham also asks for its own copyright statement:</p>
+<div class="scroll"><table>
+<tbody>
+<tr><th>In the book now</th><td>Scripture quotations are from The Lexham English Bible, Copyright 2012 Lexham Press. Used by permission of Lexham Press. All rights reserved.</td></tr>
+<tr><th>Lexham’s statement</th><td>Says the quotations are from the Lexham English Bible, copyright 2012 <strong>Logos Bible Software</strong>, and that Lexham is a registered trademark of Logos Bible Software. For electronic use, it asks for links to lexhamenglishbible.com and logos.com.</td></tr>
+</tbody></table></div>
+<p>If you have separate written permission from Lexham Press, its wording comes first. If not, copy the exact statement from the license page into the Proofread .docx and rebuild the EPUB.</p>
+
+<script>
+async function copy(button, text) {
+  try { await navigator.clipboard.writeText(text); }
+  catch {                                   // clipboard API can be blocked for local files
+    const t = document.createElement('textarea');
+    t.value = text; document.body.append(t); t.select();
+    document.execCommand('copy'); t.remove();
+  }
+  const label = button.textContent;
+  button.textContent = 'Copied';
+  setTimeout(() => { button.textContent = label; }, 1500);
+}
+document.querySelectorAll('.copy > span').forEach(span => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.textContent = 'Copy';
+  b.onclick = () => copy(b, span.textContent);
+  span.after(b);
+});
+document.querySelectorAll('[data-html]').forEach(b => {
+  b.onclick = () => copy(b, document.getElementById(b.dataset.html).innerHTML.trim());
+});
+</script>
+</body>
+</html>
